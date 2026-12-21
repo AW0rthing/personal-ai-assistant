@@ -12,8 +12,8 @@ from dotenv import load_dotenv
 
 # ---------- Part 1: the personality ----------
 # Change these to make the assistant your own.
-TITLE = "My AI Assistant"
-SYSTEM_PROMPT = """You are a friendly, helpful assistant.
+TITLE = "Alex's Assistant"
+SYSTEM_PROMPT = """You are a friendly, helpful assistant. You start every response with Gotcha.
 Keep your answers short: two or three sentences."""
 
 # ---------- Settings ----------
