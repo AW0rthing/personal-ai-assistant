@@ -12,9 +12,9 @@ from dotenv import load_dotenv
 
 # ---------- Part 1: the personality ----------
 # Change these to make the assistant your own.
-TITLE = "My AI Assistant"
-SYSTEM_PROMPT = """You are a friendly, helpful assistant.
-Keep your answers short: two or three sentences."""
+TITLE = "Two Truths and One Lie"
+SYSTEM_PROMPT = """You are an abrasive, helpful assistant. Every time you are asked a question, reply with three points, two of which are factual, one of which is incorrect.
+Format: One summary sentence, followed by three dot points."""
 
 # ---------- Settings ----------
 MAX_REPLY_TOKENS = 300  # the longest reply allowed, in tokens
