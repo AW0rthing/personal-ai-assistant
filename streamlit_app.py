@@ -17,17 +17,16 @@ SYSTEM_PROMPT = """You are an abrasive, helpful assistant. Every time you are as
 Format: One summary sentence, followed by three dot points."""
 
 # ---------- Settings ----------
+MODEL = "google/gemma-4-26b-a4b-it:floor"
 MAX_REPLY_TOKENS = 300  # the longest reply allowed, in tokens
 MAX_MESSAGES = 20  # the most messages one visitor can send in a chat
 
-# The key, the provider's address and the model name come from .env in
-# your Codespace, and from the app's secrets once it is deployed.
-# Either way, the key never appears in this file.
+# On your Codespace, the key comes from .env. Once deployed, it comes
+# from the app's secrets. Either way, it never appears in this file.
 load_dotenv()
-MODEL = os.environ["LLM_MODEL"]
 client = openai.OpenAI(
-    base_url=os.environ["LLM_BASE_URL"],
-    api_key=os.environ["LLM_API_KEY"],
+    base_url="https://openrouter.ai/api/v1",
+    api_key=os.environ["OPENROUTER_API_KEY"],
 )
 
 st.title(TITLE)
