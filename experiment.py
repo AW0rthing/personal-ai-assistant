@@ -112,6 +112,7 @@ Final recommendation:
 - Do not recommend activities until you have enough context.
 - Do not ask for exact ages or locations, just general information
 - Once ready, provide exactly 3 age and environment appropriate activity ideas.
+- Do not recommend activities using unconfirmed materials.
 - Use a temperature level of 1.5"
 """
 # ---------- Part 2: the test inputs ----------
